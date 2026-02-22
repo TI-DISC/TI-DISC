@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TI Disc — True Intelligence</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #000;
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+
+  /* SPINNING DISC */
+  .disc-wrap {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    margin: 0 auto 40px;
+  }
+
+  .disc {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 38% 32%, #1a1a22 0%, #08080c 60%);
+    border: 4px solid #111;
+    animation: spin 8s linear infinite reverse;
+    position: relative;
+    box-shadow: 0 0 60px rgba(0,0,0,0.8);
+  }
+
+  @keyframes spin {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+  }
+
+  .disc-hole {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 18px; height: 18px;
+    border-radius: 50%;
+    background: #000;
+    border: 1px solid #333;
+    z-index: 10;
+  }
+
+  /* COLOR DOTS */
+  .dot {
+    position: absolute;
+    width: 22px; height: 22px;
+    border-radius: 50%;
+    top: 50%; left: 50%;
+    transform-origin: 0 0;
+  }
+
+  /* TAGLINE */
+  .tagline {
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: #555;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-size: 42px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+    color: #fff;
+  }
+
+  .sub {
+    font-size: 18px;
+    color: #888;
+    margin-bottom: 10px;
+    line-height: 1.6;
+  }
+
+  .year-line {
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+    margin: 30px 0;
+    letter-spacing: 1px;
+  }
+
+  .year-line span {
+    color: #555;
+    text-decoration: line-through;
+  }
+
+  /* FEATURES */
+  .features {
+    list-style: none;
+    margin: 30px auto;
+    max-width: 400px;
+    text-align: left;
+  }
+
+  .features li {
+    padding: 10px 0;
+    color: #aaa;
+    font-size: 16px;
+    border-bottom: 1px solid #111;
+  }
+
+  .features li::before {
+    content: "→ ";
+    color: #fff;
+  }
+
+  /* PRICE */
+  .price-block {
+    margin: 40px 0;
+  }
+
+  .price {
+    font-size: 72px;
+    font-weight: 900;
+    color: #fff;
+    line-height: 1;
+  }
+
+  .price-sub {
+    font-size: 14px;
+    color: #555;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-top: 8px;
+  }
+
+  /* BUY BUTTON */
+  .buy-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 20px 60px;
+    background: #fff;
+    color: #000;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+
+  .buy-btn:hover {
+    background: #ddd;
+  }
+
+  .no-bs {
+    margin-top: 16px;
+    font-size: 12px;
+    color: #333;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  /* FOOTER */
+  footer {
+    margin-top: 80px;
+    color: #333;
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- DISC -->
+  <div class="disc-wrap">
+    <div class="disc">
+      <div class="disc-hole"></div>
+    </div>
+  </div>
+
+  <!-- BRAND -->
+  <p class="tagline">True Intelligence</p>
+  <h1>TI DISC</h1>
+
+  <!-- YEAR LINE -->
+  <p class="year-line">
+    <span>Windows — 1991</span> &nbsp;&nbsp; TI Disc — 2030. Today.
+  </p>
+
+  <p class="sub">Your entire computer on a thumb drive.<br>Plug in. Power on. That's it.</p>
+
+  <!-- FEATURES -->
+  <ul class="features">
+    <li>Replaces Windows entirely</li>
+    <li>Runs on any computer or TV</li>
+    <li>No updates. No subscription. No bloat.</li>
+    <li>$199 full computer — Pi + TV</li>
+    <li>Grandma can do it</li>
+  </ul>
+
+  <!-- PRICE + BUY -->
+  <div class="price-block">
+    <div class="price">$9.99</div>
+    <div class="price-sub">One serial. Download. Done.</div>
+    <a href="#" class="buy-btn">GET TI DISC</a>
+    <p class="no-bs">No returns. No refunds. No negotiations.</p>
+  </div>
+
+  <!-- CONTACT -->
+  <div style="margin-top:60px; border-top:1px solid #111; padding-top:40px; max-width:400px;">
+    <p style="color:#555; font-size:13px; letter-spacing:3px; text-transform:uppercase; margin-bottom:12px;">Contact</p>
+    <a href="mailto:jim@tiqm.io" style="color:#fff; font-size:18px; text-decoration:none; letter-spacing:2px;">jim@tiqm.io</a>
+    <p style="color:#333; font-size:12px; margin-top:8px;">Jim Rider — Clearwater, Florida</p>
+  </div>
+
+  <footer>
+    &copy; 2026 TI Disc &nbsp;|&nbsp; Patent Pending &nbsp;|&nbsp; Jim Rider — Clearwater, Florida
+  </footer>
+
+</body>
+</html>
